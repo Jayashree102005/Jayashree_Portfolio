@@ -6,9 +6,10 @@ export default function SmoothScroll() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const lenis = new Lenis({
-      lerp: 0.085,
+      lerp: 0.08,
       smoothWheel: true,
-      wheelMultiplier: 1,
+      wheelMultiplier: 0.95,
+      syncTouch: false,
     });
 
     let rafId = 0;
@@ -26,7 +27,10 @@ export default function SmoothScroll() {
       const target = hash === '#top' ? 0 : document.querySelector(hash);
       if (target === null) return;
       e.preventDefault();
-      lenis.scrollTo(target, { offset: hash === '#top' ? 0 : -76 });
+      lenis.scrollTo(target, {
+        offset: hash === '#top' ? 0 : -80,
+        duration: 1.1,
+      });
     };
 
     document.addEventListener('click', onAnchorClick);

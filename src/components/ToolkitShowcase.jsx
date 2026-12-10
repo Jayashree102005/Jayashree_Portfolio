@@ -53,7 +53,7 @@ function CenterLaptop() {
       <div className="pointer-events-none absolute inset-4 rounded-full bg-[radial-gradient(circle,rgba(155,92,255,0.42)_0%,transparent_70%)] blur-xl" aria-hidden="true" />
 
       {/* Subtle animated orbital light ring */}
-      <div className="pointer-events-none absolute h-52 w-64 -rotate-12 rounded-[100%] border border-[#C9A8FF]/55 shadow-[0_0_24px_rgba(155,92,255,0.35)] sm:h-72 sm:w-96" style={{ animation: 'spin 18s linear infinite' }} aria-hidden="true">
+      <div className="pointer-events-none absolute h-52 w-64 -rotate-12 rounded-[100%] border border-[#C9A8FF]/55 shadow-[0_0_24px_rgba(155,92,255,0.35)] sm:h-72 sm:w-80 lg:h-64 lg:w-72 xl:h-72 xl:w-96" style={{ animation: 'spin 18s linear infinite' }} aria-hidden="true">
         <span className="absolute -top-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rounded-full bg-gradient-to-br from-white via-[#C084FC] to-[#6D28D9] shadow-[0_0_14px_#A855F7] sm:h-3.5 sm:w-3.5" />
       </div>
 
@@ -62,14 +62,14 @@ function CenterLaptop() {
         src="/images/toolkit-laptop.jpg"
         alt="3D coding laptop on purple pedestal"
         loading="lazy"
-        className="relative z-10 h-[260px] w-[260px] select-none object-contain [mask-image:radial-gradient(closest-side,black_58%,transparent_96%)] dark:hidden sm:h-[360px] sm:w-[360px] lg:h-[420px] lg:w-[420px]"
+        className="relative z-10 h-[240px] w-[240px] select-none object-contain [mask-image:radial-gradient(closest-side,black_58%,transparent_96%)] dark:hidden sm:h-[340px] sm:w-[340px] lg:h-[310px] lg:w-[310px] xl:h-[420px] xl:w-[420px]"
         style={{ animation: 'laptopSway 6s ease-in-out infinite' }}
       />
       <img
         src="/images/toolkit-laptop-dark.jpg"
         alt="3D coding laptop on purple pedestal"
         loading="lazy"
-        className="relative z-10 hidden h-[260px] w-[260px] select-none object-contain [mask-image:radial-gradient(closest-side,black_58%,transparent_96%)] dark:block sm:h-[360px] sm:w-[360px] lg:h-[420px] lg:w-[420px]"
+        className="relative z-10 hidden h-[240px] w-[240px] select-none object-contain [mask-image:radial-gradient(closest-side,black_58%,transparent_96%)] dark:block sm:h-[340px] sm:w-[340px] lg:h-[310px] lg:w-[310px] xl:h-[420px] xl:w-[420px]"
         style={{ animation: 'laptopSway 6s ease-in-out infinite' }}
       />
     </div>
@@ -128,9 +128,9 @@ export default function ToolkitShowcase({ techStack }) {
             videoSrc="/videos/skills.webm"
             alt="Jayashree chibi avatar in toolkit section"
             float
-            className="h-28 w-28 object-contain drop-shadow-[0_14px_24px_rgba(42,16,88,0.45)] sm:h-36 sm:w-36"
+            className="h-24 w-24 object-contain drop-shadow-[0_14px_24px_rgba(42,16,88,0.45)] sm:h-32 sm:w-32 lg:h-36 lg:w-36"
           />
-          <h2 className="text-5xl sm:text-6xl">
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl">
             My <span className="script text-[var(--pri)]">toolkit</span>
           </h2>
         </div>
@@ -159,7 +159,7 @@ export default function ToolkitShowcase({ techStack }) {
 
         {/* Remaining categories (Services & Auth, Deployment, CMS) */}
         {extraCards.length > 0 && (
-          <div className="mt-8 grid gap-8 md:grid-cols-3">
+          <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {extraCards.map((g, idx) => (
               <TechCard key={g.category} group={g} delay={`${0.25 + idx * 0.08}s`} />
             ))}
