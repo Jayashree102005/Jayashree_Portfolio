@@ -106,7 +106,7 @@ export const projects = [
     badge: 'Featured Project · E-Commerce',
     title: 'ZOVEN – Full-Stack E-Commerce Website',
     tagline:
-      'A full-stack e-commerce platform with customer shopping flows, OTP & Google auth, online payments, and a separate admin dashboard.',
+      'A full-stack e-commerce platform with customer shopping flows, Google auth, online payments, and a separate admin dashboard.',
     description:
       'A full-stack e-commerce platform where customers can browse products, register, log in, add items to their cart, manage wishlists and place orders, with a separate admin dashboard to manage products, customers and orders.',
     stack: [
@@ -127,7 +127,7 @@ export const projects = [
       {
         heading: 'Customer Features',
         items: [
-          { label: 'Registration & Login', detail: 'Email OTP verification and Google authentication' },
+          { label: 'Registration & Login', detail: 'Google authentication' },
           { label: 'Product Browsing', detail: 'Search, filter and browse by category' },
           { label: 'Product Details', detail: 'Detailed product pages and categories' },
           { label: 'Cart & Wishlist', detail: 'Save items for later and manage the cart' },
