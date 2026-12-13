@@ -379,8 +379,8 @@ export default function App() {
 
               <div className="mt-10 grid items-stretch gap-4 md:grid-cols-12">
                 <div className="flex flex-col justify-center rounded-3xl bg-gradient-to-br from-[#9B5CFF] to-[#4C1D95] p-5 text-white shadow-[0_18px_36px_-18px_var(--glow)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_26px_48px_-16px_var(--glow)] md:col-span-5">
-                  <p className="text-sm font-bold opacity-80">Currently building</p>
-                  <p className="mt-1.5 text-sm leading-relaxed">Working as a <b>Web Developer (MERN Stack)</b> at <b>Helios Business Solutions, Chennai</b>, crafting responsive interfaces, scalable REST APIs, and end-to-end web products.</p>
+                  <p className="text-sm font-bold opacity-80">Open to opportunities</p>
+                  <p className="mt-1.5 text-sm leading-relaxed">Actively seeking <b>Full Stack / MERN Stack Developer</b> roles, crafting responsive interfaces, scalable REST APIs, and end-to-end web products.</p>
                 </div>
                 <div className="flex flex-col justify-between gap-3 md:col-span-7">
                   {education.map((e) => (

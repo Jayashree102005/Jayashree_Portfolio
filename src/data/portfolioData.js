@@ -4,7 +4,7 @@ export const profile = {
   role: 'Full Stack Developer',
   currentRole: 'Web Developer (MERN Stack) at Helios Business Solutions, Chennai',
   location: 'Chennai, Tamil Nadu, India',
-  availability: 'Web Developer @ Helios Business Solutions',
+  availability: 'Open to opportunities',
   email: 'jayashreelife123@gmail.com',
   linkedin: 'https://www.linkedin.com/in/jayashreekannan05',
   github: 'https://github.com/Jayashree102005',
