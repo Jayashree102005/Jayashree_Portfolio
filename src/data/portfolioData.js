@@ -68,7 +68,7 @@ export const experience = [
     company: 'Helios Business Solutions',
     companyUrl: null,
     type: 'Full-time',
-    period: 'Sep 2026 – Present',
+    period: 'Sep 2026 – Dec 2026',
     location: 'Chennai, Tamil Nadu, India',
     summary:
       'Building and maintaining full-stack web applications using the MERN stack (MongoDB, Express, React, and Node.js), delivering clean interfaces and reliable backend integrations.',
@@ -180,6 +180,54 @@ export const projects = [
       },
     ],
     githubUrl: 'https://github.com/Jayashree102005',
+  },
+  {
+    id: 'cardiocare',
+    featured: true,
+    liveUrl: 'https://client-five-taupe-36.vercel.app/',
+    badge: 'MERN Stack · Healthcare',
+    title: 'CardioCare – Clinic Appointment Platform',
+    tagline:
+      'A full-stack MERN application for a cardiology clinic that handles online appointment booking, doctor scheduling, and digital prescriptions with role-based dashboards.',
+    description:
+      'Instead of managing appointments through phone calls and paper registers, CardioCare keeps booking, scheduling, and prescriptions in one place. Each user signs in and sees only what their role needs, protected by role-based access control.',
+    highlights: [
+      'Appointment Booking',
+      'Doctor Management',
+      'Digital Prescriptions',
+      'Token System',
+    ],
+    cardStack: ['MongoDB', 'Express', 'React', 'Node.js', 'Role-Based Access Control'],
+    stack: [
+      'MongoDB',
+      'Express',
+      'React',
+      'Node.js',
+      'Tailwind CSS',
+      'JWT',
+      'Role-Based Access Control',
+    ],
+    roles: [
+      { name: 'Admin', desc: 'Full control and a clinic-wide overview' },
+      { name: 'Doctor', desc: 'Patients, schedule, and prescriptions' },
+      { name: 'Patient', desc: 'Appointments, records, and prescriptions' },
+    ],
+    sections: [
+      {
+        heading: 'Key Features',
+        items: [
+          { label: 'Appointment Booking', detail: 'Book by doctor, service, date, and time' },
+          { label: 'Token System', detail: 'Automatic daily token number for each booking' },
+          { label: 'Doctor Management', detail: 'Add, edit, and remove doctors with auto-created logins' },
+          { label: 'Dynamic Scheduling', detail: 'Doctors set their available days and time slots' },
+          { label: 'Digital Prescriptions', detail: 'Doctors write prescriptions that patients view online' },
+          { label: 'Status Tracking', detail: 'Pending, Accepted, Completed, or Cancelled with a reason' },
+          { label: 'Medical Records', detail: 'Visit history with PDF download' },
+          { label: 'Authentication', detail: 'Secure login with JWT and encrypted passwords' },
+        ],
+      },
+    ],
+    githubUrl: 'https://github.com/Jayashree102005/Clinic-appointment',
   },
 ];
 

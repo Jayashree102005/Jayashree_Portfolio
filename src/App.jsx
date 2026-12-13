@@ -64,7 +64,8 @@ function Tilt({ children }) {
 }
 
 function Case({ p, flip, onOpen }) {
-  const feats = p.sections.flatMap((s) => s.items).slice(0, 4);
+  const feats = p.highlights ?? p.sections.flatMap((s) => s.items).slice(0, 4).map((f) => f.label);
+  const cardStack = p.cardStack ?? p.stack.slice(0, 6);
   const name = p.title.split(' – ')[0];
   return (
     <div className={`case rv ${flip ? 'flip' : ''}`}>
@@ -89,8 +90,8 @@ function Case({ p, flip, onOpen }) {
         <p className="eyebrow">{p.badge}</p>
         <h3 className="mt-3 text-3xl leading-tight sm:text-4xl lg:text-5xl">{p.title}</h3>
         <p className="mt-4 max-w-lg leading-relaxed mute">{p.tagline}</p>
-        <ul className="mt-5 grid gap-2 sm:grid-cols-2">{feats.map((f) => <li key={f.label} className="hlt"><Check size={14} />{f.label}</li>)}</ul>
-        <div className="mt-5 flex flex-wrap gap-1.5">{p.stack.slice(0, 6).map((t) => <span key={t} className="tag">{t}</span>)}</div>
+        <ul className="mt-5 grid gap-2 sm:grid-cols-2">{feats.map((label) => <li key={label} className="hlt"><Check size={14} />{label}</li>)}</ul>
+        <div className="mt-5 flex flex-wrap gap-1.5">{cardStack.map((t) => <span key={t} className="tag">{t}</span>)}</div>
         <div className="mt-7 flex flex-wrap gap-3">
           {p.liveUrl && (
             <a href={p.liveUrl} target="_blank" rel="noreferrer" className="btn">View live <ArrowUpRight size={15} /></a>
